@@ -5,7 +5,7 @@ const app = express();
 app.use(express.json());
 
 const port = 3000;
-const verifyToken = "vibecode";
+const verifyToken = process.env.VERIFY_TOKEN || "vibecode";
 
 app.get("/", (req, res) => {
   const {
